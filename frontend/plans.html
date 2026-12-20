@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PLAN - Mipango</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MY PLAN</h1>
+    <p>Usimamizi wa Mipango na Majukumu</p>
+    <a href="dashboard.html" style="color:white;">Rudi Dashboard</a>
+</header>
+
+<main class="dashboard">
+
+    <h2>Ongeza Mpango Mpya</h2>
+
+    <form id="planForm">
+
+        <label>Jina la Mpango</label>
+        <input type="text" id="title" required>
+
+        <label>Maelezo ya Mpango</label>
+        <textarea id="description"></textarea>
+
+        <label>Tarehe ya Kuanza</label>
+        <input type="date" id="start_date">
+
+        <label>Tarehe ya Kumaliza</label>
+        <input type="date" id="end_date">
+
+        <label>Hali ya Mpango</label>
+        <select id="status">
+            <option value="pending">Unasubiri</option>
+            <option value="ongoing">Unaendelea</option>
+            <option value="completed">Umekamilika</option>
+            <option value="suspended">Umesimamishwa</option>
+        </select>
+
+        <button type="submit">Hifadhi Mpango</button>
+
+    </form>
+
+    <h2 style="margin-top:30px;">Mipango Yangu</h2>
+
+    <div id="plansList">Inapakia mipango...</div>
+
+</main>
+
+<script src="app.js"></script>
+
+</body>
+</html>

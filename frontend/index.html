@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY-PLAN-SYSTEM | Usajili</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <h1>MY-PLAN-SYSTEM</h1>
+        <h2>Tengeneza Akaunti</h2>
+
+        <form id="registerForm">
+            <input
+                type="text"
+                id="full_name"
+                placeholder="Jina lako kamili"
+                required
+            >
+
+            <input
+                type="email"
+                id="email"
+                placeholder="Email yako"
+                required
+            >
+
+            <input
+                type="password"
+                id="password"
+                placeholder="Password (angalau herufi 8)"
+                required
+            >
+
+            <button type="submit">JISAJILI</button>
+        </form>
+
+        <p id="message"></p>
+
+        <p>
+            Tayari una akaunti?
+            <a href="login.html">Ingia hapa</a>
+        </p>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

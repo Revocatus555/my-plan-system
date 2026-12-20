@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PLAN - Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>MY PLAN</h1>
+        <p>Karibu kwenye mfumo wa usimamizi</p>
+        <button onclick="logout()">Toka</button>
+    </header>
+
+    <main class="dashboard">
+        <h2>Dashboard</h2>
+
+        <div class="dashboard-menu">
+            <a href="#">Watumiaji na Wafanyakazi</a>
+            <a href="#">Miradi</a>
+            <a href="#">Mipango na Majukumu</a>
+            <a href="#">Ratiba</a>
+            <a href="#">Mapato na Matumizi</a>
+            <a href="#">Ripoti</a>
+            <a href="#">Mipangilio</a>
+        </div>
+    </main>
+
+    <script>
+        function logout() {
+            localStorage.removeItem("token");
+            localStorage.removeItem("user");
+            window.location.href = "index.html";
+        }
+    </script>
+
+</body>
+</html>

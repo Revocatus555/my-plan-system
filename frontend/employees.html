@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="sw">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MY PLAN - Wafanyakazi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>MY PLAN</h1>
+    <p>Usimamizi wa Wafanyakazi</p>
+    <a href="dashboard.html" style="color:white;">Rudi Dashboard</a>
+</header>
+
+<main class="dashboard">
+
+    <h2>Sajili Mfanyakazi Mpya</h2>
+
+    <form id="employeeForm">
+
+        <label>Jina Kamili</label>
+        <input type="text" id="full_name" required>
+
+        <label>Email</label>
+        <input type="email" id="email" required>
+
+        <label>Password</label>
+        <input type="password" id="password" minlength="8" required>
+
+        <label>Nafasi ya Kazi</label>
+        <select id="role" required>
+            <option value="">Chagua nafasi</option>
+            <option value="administrator">Administrator</option>
+            <option value="manager">Manager</option>
+            <option value="accountant">Accountant</option>
+            <option value="employee">Employee</option>
+        </select>
+
+        <button type="submit">Sajili Mfanyakazi</button>
+
+    </form>
+
+    <h2 style="margin-top:30px;">Orodha ya Wafanyakazi</h2>
+
+    <div id="employeesList">Inapakia wafanyakazi...</div>
+
+</main>
+
+<script src="employees.js"></script>
+
+</body>
+</html>
