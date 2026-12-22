@@ -1,11 +1,12 @@
 const express = require("express");
 const router = express.Router();
+
 console.log("EMPLOYEE ROUTES ZIMEPAKULIWA");
+
 const {
-    
     createEmployee,
     getEmployees
-} = require("../controllers/employeeController");
+} = require("../controllers/employeecontroller");
 
 const {
     verifyToken,
